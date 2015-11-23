@@ -13,6 +13,6 @@
     首先从远程的origin的master主分支下载最新的版本到origin/master分支上<br>
 `git fetch origin master`<br>
    然后比较本地的master分支和origin/master分支的差别<br>
-`git log -p master..origin/master`<br>
+`git log -p master origin/master`<br>
    最后进行合并<br>
 `git merge origin/master`<br>
